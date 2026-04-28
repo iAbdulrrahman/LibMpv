@@ -12,9 +12,9 @@ public class MuteUnMuteToSymbolConverter : IValueConverter
     {
         if (value is bool muted)
         {
-            return muted ? Symbol.Mute : Symbol.Volume;
+            return muted ? FASymbol.Mute : FASymbol.Volume;
         }
-        return Symbol.Volume;
+        return FASymbol.Volume;
     }
 
     public object? ConvertBack(object? value, Type targetType, object? parameter, CultureInfo culture)

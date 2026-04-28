@@ -44,7 +44,7 @@
                             Margin="10,10,10,10"
                             FontSize="18"
                             Text="Channel List" />
-                        <fa:SymbolIcon
+                        <fa:FASymbolIcon
                             Grid.Column="0"
                             Margin="10,10,10,10"
                             HorizontalAlignment="Center"
@@ -86,7 +86,7 @@
                             Margin="10,10,10,10"
                             FontSize="18"
                             Text="{Binding CurrentChannelGroup}" />
-                        <fa:SymbolIcon
+                        <fa:FASymbolIcon
                             Grid.Column="1"
                             Margin="10,10,10,10"
                             HorizontalAlignment="Center"
@@ -137,7 +137,7 @@
                     Background="Transparent"
                     BorderBrush="Transparent"
                     Command="{Binding TogglePlayPauseCommand}">
-                    <fa:SymbolIcon
+                    <fa:FASymbolIcon
                         HorizontalAlignment="Left"
                         VerticalAlignment="Center"
                         FontSize="28"
@@ -166,7 +166,7 @@
                     Background="Transparent"
                     BorderBrush="Transparent"
                     Command="{Binding ToggleMuteCommand}">
-                    <fa:SymbolIcon
+                    <fa:FASymbolIcon
                         HorizontalAlignment="Center"
                         VerticalAlignment="Center"
                         FontSize="16"
@@ -186,7 +186,7 @@
                     Background="Transparent"
                     BorderBrush="Transparent"
                     Command="{Binding TogglePlayListVisibilityCommand}">
-                    <fa:SymbolIcon
+                    <fa:FASymbolIcon
                         HorizontalAlignment="Center"
                         VerticalAlignment="Center"
                         FontSize="16"
@@ -198,7 +198,7 @@
                     Background="Transparent"
                     BorderBrush="Transparent"
                     Command="{Binding ToggleSettingsVisibilityCommand}">
-                    <fa:SymbolIcon
+                    <fa:FASymbolIcon
                         HorizontalAlignment="Center"
                         VerticalAlignment="Center"
                         FontSize="16"

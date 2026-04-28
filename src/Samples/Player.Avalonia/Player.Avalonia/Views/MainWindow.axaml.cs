@@ -3,7 +3,7 @@ using FluentAvalonia.UI.Windowing;
 
 namespace Player.Avalonia.Views;
 
-public partial class MainWindow : AppWindow
+public partial class MainWindow : FAAppWindow
 {
     public MainWindow()
     {

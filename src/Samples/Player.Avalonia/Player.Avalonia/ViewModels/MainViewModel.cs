@@ -10,8 +10,8 @@ namespace Player.Avalonia.ViewModels;
 
 public partial class MainViewModel : BaseMpvContextViewModel
 {
-    [ObservableProperty] private Symbol playPauseSymbol = Symbol.PlayFilled;
-    [ObservableProperty] private Symbol muteUnmuteSymbol = Symbol.Volume;
+    [ObservableProperty] private FASymbol playPauseSymbol = FASymbol.PlayFilled;
+    [ObservableProperty] private FASymbol muteUnmuteSymbol = FASymbol.Volume;
 
     public bool IsTextDurationsVisible => FunctionResolverFactory.GetPlatformId() != LibMpvPlatformID.Android;
     public MainViewModel()

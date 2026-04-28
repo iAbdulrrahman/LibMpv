@@ -31,7 +31,7 @@
                     Background="Transparent"
                     BorderBrush="Transparent"
                     Command="{Binding TogglePlayPauseCommand}">
-                    <fa:SymbolIcon
+                    <fa:FASymbolIcon
                         HorizontalAlignment="Left"
                         VerticalAlignment="Center"
                         FontSize="28"
@@ -65,7 +65,7 @@
                     Background="Transparent"
                     BorderBrush="Transparent"
                     Command="{Binding ToggleMuteCommand}">
-                    <fa:SymbolIcon
+                    <fa:FASymbolIcon
                         HorizontalAlignment="Center"
                         VerticalAlignment="Center"
                         FontSize="16"
@@ -83,7 +83,7 @@
 
                 <DropDownButton Grid.Column="2">
                     <DropDownButton.Content>
-                        <fa:SymbolIcon
+                        <fa:FASymbolIcon
                             HorizontalAlignment="Center"
                             VerticalAlignment="Center"
                             FontSize="16"

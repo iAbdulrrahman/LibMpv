@@ -16,12 +16,12 @@ public class PlayerStateToPlayPauseSymbolConverter : IValueConverter
             switch (state)
             {
                 case PlayerState.Playing:
-                    return Symbol.PauseFilled;
+                    return FASymbol.PauseFilled;
                 case PlayerState.Paused:
-                    return Symbol.PlayFilled;
+                    return FASymbol.PlayFilled;
             }
         }
-        return Symbol.PlayFilled;
+        return FASymbol.PlayFilled;
     }
 
     public object? ConvertBack(object? value, Type targetType, object? parameter, CultureInfo culture)
