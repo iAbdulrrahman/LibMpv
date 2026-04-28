@@ -1,4 +1,5 @@
 ﻿using Avalonia;
+using Avalonia.Controls;
 using Avalonia.Data;
 using Avalonia.OpenGL;
 using Avalonia.OpenGL.Controls;
@@ -36,7 +37,7 @@ public class OpnGlVideoView: OpenGlControlBase, IMpvVideoView
     {
         if (mpvContext!=null && getProcAddres!=null)
         {
-            var scaling = VisualRoot!.RenderScaling;
+            var scaling = TopLevel.GetTopLevel(this)?.RenderScaling ?? 1.0;
             var width = Math.Max(1, (int)(Bounds.Width * scaling));
             var height = Math.Max(1, (int)(Bounds.Height * scaling));
             mpvContext.RenderOpenGl(width, height, fbo, 1);
